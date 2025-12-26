@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="right">
+        <h1>Temperature Converter</h1>
+
+        <input type="number" id="tempInput" placeholder="Enter temperature">
+
+        <select id="unit">
+            <option value="c">Celsius to Fahrenheit</option>
+            <option value="f">Fahrenheit to Celsius</option>
+        </select>
+
+        <button onclick="convertTemp()">Convert</button>
+
+        <div id="result"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
